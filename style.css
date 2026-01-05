@@ -1,0 +1,100 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #050505;
+    font-family: 'Poppins', sans-serif;
+}
+
+#welcome-screen {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle, #1a0033 0%, #050505 100%);
+    z-index: 10;
+    transition: 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    padding: 50px;
+    border-radius: 30px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 20px rgba(255, 0, 255, 0.2);
+}
+
+h1 {
+    color: #fff;
+    text-shadow: 0 0 10px #ff00ff;
+    margin-bottom: 30px;
+}
+
+input {
+    display: block;
+    width: 280px;
+    padding: 12px;
+    margin: 15px auto;
+    border: 2px solid #00f2ff;
+    background: rgba(0, 0, 0, 0.5);
+    color: #00f2ff;
+    border-radius: 10px;
+    outline: none;
+    text-align: center;
+    font-family: inherit;
+}
+
+button {
+    margin-top: 20px;
+    padding: 15px 40px;
+    background: transparent;
+    color: #ff00ff;
+    border: 2px solid #ff00ff;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.4s;
+}
+
+button:hover {
+    background: #ff00ff;
+    color: #fff;
+    box-shadow: 0 0 30px #ff00ff;
+}
+
+#wish-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #ffffff;
+    font-size: 1.4rem;
+    width: 85%;
+    max-width: 500px;
+    text-align: center;
+    line-height: 1.6;
+    pointer-events: none;
+    z-index: 100;
+    text-shadow: 2px 2px 15px rgba(0, 0, 0, 0.9); 
+    background: rgba(0, 0, 0, 0.6); 
+    padding: 30px;
+    border-radius: 20px;
+    transition: opacity 1s;
+}
+
+.hidden { 
+    opacity: 0;
+    visibility: hidden;
+}
+
+#wish-text {
+    white-space: pre-line; 
+    margin: 0;
+}

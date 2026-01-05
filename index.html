@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Surprise!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="welcome-screen">
+        <div class="glass-card">
+            <h1>🎂 Birthday Surprise! 🎂</h1>
+            <input type="text" id="userName" placeholder="Enter Name..." required>
+            <input type="number" id="userAge" placeholder="Enter Age..." required>
+            <button onclick="startExperience()">Open Gift 🎁</button>
+        </div>
+    </div>
+
+    <div id="container"></div>
+
+    <div id="wish-container" class="hidden">
+        <h2 id="wish-text"></h2>
+    </div>
+
+    <audio id="birthdayMusic" loop>
+    <source src="song/happy-birthday-357371.mp3" type="audio/mpeg">
+</audio>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
